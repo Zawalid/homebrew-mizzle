@@ -22,27 +22,8 @@ brew install --cask zawalid/mizzle/mizzle
 
 ## First launch
 
-Mizzle is signed with its own certificate but not notarized by Apple, because there is no Apple Developer account behind
-it yet. So the first time you open it, macOS says it could not check the app. That message is about the missing
-notarization. You confirm once and macOS remembers.
-
-**macOS 15 and later**
-
-1. Open Mizzle from Applications. When the warning appears, click **Done**. Do not move it to the Trash.
-2. Open **System Settings**, **Privacy & Security**, and scroll to **Security**.
-3. Next to the line saying Mizzle was blocked, click **Open Anyway**, confirm with your password or Touch ID, then click
-   **Open**.
-
-**macOS 14**
-
-1. Right-click Mizzle in Applications and choose **Open**.
-2. Click **Open** in the question that appears.
-
-**From Terminal**, only if you trust where the download came from. It removes the flag that marks the app as downloaded:
-
-```bash
-xattr -dr com.apple.quarantine /Applications/Mizzle.app
-```
+Mizzle is signed with a Developer ID and notarized by Apple, so it opens like any other app. macOS asks once whether
+you want to open an app downloaded from the internet; click **Open**.
 
 ## Checking a download
 

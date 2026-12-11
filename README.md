@@ -172,8 +172,7 @@ brew trust zawalid/mizzle
 brew install --cask zawalid/mizzle/mizzle
 ```
 
-**First launch.** Mizzle is signed but not notarized by Apple yet, so macOS blocks it the first time. Open it, click
-Done on the warning, then choose Open Anyway in System Settings, Privacy & Security. The [install guide](docs/install.md)
+**First launch.** Mizzle is notarized by Apple, so it opens like any other app. The [install guide](docs/install.md)
 has every step, checking the download, and removing Mizzle.
 
 ## Updates

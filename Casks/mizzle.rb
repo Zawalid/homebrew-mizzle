@@ -4,8 +4,8 @@
 # Homebrew cask for Mizzle. Lives in the public downloads repository Zawalid/homebrew-mizzle as Casks/mizzle.rb.
 # In the source repository this is the template: scripts/cask.sh <version> fills in the version and checksum.
 cask "mizzle" do
-  version "0.1.0"
-  sha256 "16b6dc29624bf674b068e297f117fc4eac2b1a3ce22ac1029e0e30235aba2b66"
+  version "0.1.1"
+  sha256 "7355c3b1152f60732d052685a0fc8c8c09f2476bbea3ce7fbe168e01a0933ae6"
 
   url "https://github.com/Zawalid/homebrew-mizzle/releases/download/v#{version}/Mizzle-#{version}.dmg"
   name "Mizzle"
@@ -24,12 +24,4 @@ cask "mizzle" do
     "~/Library/Logs/Mizzle",
     "~/Library/Preferences/com.zawalid.mizzle.plist",
   ]
-
-  caveats <<~EOS
-    Mizzle needs macOS 14.6 or later.
-    It is not notarized by Apple yet, so macOS blocks it the first time you open it.
-    Choose Open Anyway in System Settings, Privacy & Security, or run:
-      xattr -dr com.apple.quarantine #{appdir}/Mizzle.app
-    Mizzle asks for no Accessibility or Screen Recording permission.
-  EOS
 end
